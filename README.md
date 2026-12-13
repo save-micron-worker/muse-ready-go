@@ -1,4 +1,4 @@
-# Muse Ready Go｜如何使用 Muse 推播正確資訊
+# 如何使用 Muse 推播工會正確資訊
 
 簡單好懂的 **Muse from Meta** 新手教學靜態網站：
 

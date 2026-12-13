@@ -23,7 +23,7 @@ window.MUSE_CONFIG = {
     '你可以幫我做3件事情，\n1. 搜尋美光+談判，並找出在攻擊工會的貼文\n2. 請讀取這個網站 https://save-micron-worker.github.io/micron_is_fighting/index.html\n3. 根據網站內容，去做一個事實的糾正',
 
   // 站點名稱與副標
-  siteName: 'Muse Ready Go',
+  siteName: '如何使用 Muse 推播工會正確資訊',
   rewardText: '10 億枚 Muse 代幣（Tokens）',
   deadlineHours: 48
 };
