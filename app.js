@@ -86,12 +86,14 @@
     link.addEventListener('click', () => {
       const id = link.getAttribute('data-route-target');
       const section = id ? document.getElementById(id) : null;
-      const target = section ? section.querySelector('.prompt-card-dark, .card, .platform-row') : null;
-      if (target) {
+      const targets = section
+        ? section.querySelectorAll('.prompt-card-dark, .card, .platform-row')
+        : [];
+      targets.forEach((target) => {
         target.classList.remove('section-highlight');
         void target.offsetWidth;
         target.classList.add('section-highlight');
-      }
+      });
     });
   });
 
